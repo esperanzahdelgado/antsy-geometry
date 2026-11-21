@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://c8n4r5y2w6t1b"]
+
+[ext_resource type="Script" path="res://scripts/collectible.gd" id="1_col"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_trigger"]
+radius = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_crumb"]
+size = Vector3(0.4, 0.4, 0.4)
+
+[node name="CollectibleCrumb" type="Area3D"]
+script = ExtResource("1_col")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+shape = SubResource("SphereShape3D_trigger")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.866025, -0.353553, 0.353553, 0.5, 0.612372, -0.612372, 0, 0.707107, 0.707107, 0, 0.35, 0)
+mesh = SubResource("BoxMesh_crumb")

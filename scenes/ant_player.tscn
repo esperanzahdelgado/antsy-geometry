@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://b7k3m2x9p1q4a"]
+
+[ext_resource type="Script" path="res://scripts/ant_controller.gd" id="1_ant"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.35
+height = 1.2
+
+[node name="AntPlayer" type="CharacterBody3D"]
+floor_stop_on_slope = false
+floor_block_on_wall = false
+floor_max_angle = 3.14159
+script = ExtResource("1_ant")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="Head" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head"]
+current = true
+fov = 75.0
+
+[node name="SurfaceRayCast" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+target_position = Vector3(0, -1.6, 0)
