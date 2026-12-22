@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blg8iminmi730"
-path.s3tc="res://.godot/imported/T_CloudMask.jpeg-a2d9002f5483d951299c4d78d6ac1587.s3tc.ctex"
+uid="uid://c78w8tuwn52yw"
+path.s3tc="res://.godot/imported/T_Cloud_Curve.jpg-38240dfc287be4291479b3b0a9a68ffc.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://textures/cloud/T_CloudMask.jpeg"
-dest_files=["res://.godot/imported/T_CloudMask.jpeg-a2d9002f5483d951299c4d78d6ac1587.s3tc.ctex"]
+source_file="res://textures/cloud/T_Cloud_Curve.jpg"
+dest_files=["res://.godot/imported/T_Cloud_Curve.jpg-38240dfc287be4291479b3b0a9a68ffc.s3tc.ctex"]
 
 [params]
 

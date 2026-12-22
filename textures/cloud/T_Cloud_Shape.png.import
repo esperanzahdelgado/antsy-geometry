@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://322cuw6itw8q"
-path.s3tc="res://.godot/imported/T_CloudNoise.png-998208e9d51eb1640d430dab536feae6.s3tc.ctex"
+uid="uid://nfsmq5w4qyal"
+path.s3tc="res://.godot/imported/T_Cloud_Shape.png-76e06ca1a8a9ac453f27c8825ab34e6f.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://textures/cloud/T_CloudNoise.png"
-dest_files=["res://.godot/imported/T_CloudNoise.png-998208e9d51eb1640d430dab536feae6.s3tc.ctex"]
+source_file="res://textures/cloud/T_Cloud_Shape.png"
+dest_files=["res://.godot/imported/T_Cloud_Shape.png-76e06ca1a8a9ac453f27c8825ab34e6f.s3tc.ctex"]
 
 [params]
 
